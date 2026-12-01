@@ -60,7 +60,7 @@ function ArticleCopy({ mobile = false }: { mobile?: boolean }) {
   return (
     <div className="flex flex-col gap-8">
       <p
-        className={`${barlow.className} text-base font-normal leading-6 text-(color:--primary-black) lg:text-lg lg:font-medium lg:leading-7`}
+        className={`${barlow.className} text-base font-normal leading-6 text-(--primary-black) lg:text-lg lg:font-medium lg:leading-7`}
       >
         Louisville-based handcrafted small batch gin brand Ginkins Gin announces
         the release of its Golden Bloom Gin just in time for the holidays — the
@@ -68,7 +68,7 @@ function ArticleCopy({ mobile = false }: { mobile?: boolean }) {
         its flagship Louisville Dry Gin. For more information, visit{' '}
         <a
           href="https://ginkinsgin.com/"
-          className={`${mobile ? 'text-(color:--primary-black)' : 'text-(color:--primary-red-200)'} underline underline-offset-2`}
+          className={`${mobile ? 'text-(--primary-black)' : 'text-(--primary-red-200)'} underline underline-offset-2`}
         >
           GinkinsGin.com
         </a>
@@ -76,7 +76,7 @@ function ArticleCopy({ mobile = false }: { mobile?: boolean }) {
       </p>
 
       <div
-        className={`${barlow.className} space-y-4 text-base font-normal leading-6 text-(color:--primary-black)`}
+        className={`${barlow.className} space-y-4 text-base font-normal leading-6 text-(--primary-black)`}
       >
         <p>
           Ginkins Gin is a premium, award-winning gin crafted in Louisville,
@@ -93,7 +93,7 @@ function ArticleCopy({ mobile = false }: { mobile?: boolean }) {
       </div>
 
       <blockquote
-        className={`${cormorant.className} w-full text-3xl font-medium italic leading-9 text-(color:--primary-red-main) lg:mr-4 lg:w-[calc(100%+16px)] lg:text-4xl lg:leading-10`}
+        className={`${cormorant.className} w-full text-3xl font-medium italic leading-9 text-(--primary-red-main) lg:mr-4 lg:w-[calc(100%+16px)] lg:text-4xl lg:leading-10`}
       >
         “Elderflower brings a beautiful dimension to the spirit, allowing us to
         create something delicate yet full of personality. It’s a gin that
@@ -101,7 +101,7 @@ function ArticleCopy({ mobile = false }: { mobile?: boolean }) {
       </blockquote>
 
       <div
-        className={`${barlow.className} space-y-4 text-base font-normal leading-6 text-(color:--primary-black)`}
+        className={`${barlow.className} space-y-4 text-base font-normal leading-6 text-(--primary-black)`}
       >
         <p>
           Golden Bloom Gin is an elegant, floral-forward expression, with
@@ -134,7 +134,7 @@ function ArticleCopy({ mobile = false }: { mobile?: boolean }) {
       />
 
       <p
-        className={`${barlow.className} text-base font-normal leading-6 text-(color:--primary-red-main)`}
+        className={`${barlow.className} text-base font-normal leading-6 text-(--primary-red-main)`}
       >
         <strong className="font-bold">Golden Bloom, MSRP $44.95/750mL,</strong>{' '}
         is available now for purchase at select retailers, bars and restaurants
@@ -153,7 +153,7 @@ function DesktopGallery() {
           key={image.id}
           src={image.src}
           alt={image.alt}
-          className="aspect-[391/563]"
+          className="aspect-391/563"
           sizes="(min-width: 1024px) 30vw, 86vw"
         />
       ))}
@@ -175,7 +175,7 @@ export default function PressReleaseArticle() {
           <PressPhoto
             src={pressImages.holiday.src}
             alt={pressImages.holiday.alt}
-            className="aspect-[569/810]"
+            className="aspect-569/810"
             sizes="(min-width: 1024px) 46.87vw, 100vw"
             priority
           />
@@ -187,7 +187,7 @@ export default function PressReleaseArticle() {
         <PressPhoto
           src={pressImages.holiday.src}
           alt={pressImages.holiday.alt}
-          className="h-[500px]"
+          className="h-125"
           sizes="100vw"
           priority
         />
