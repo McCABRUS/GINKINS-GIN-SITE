@@ -29,6 +29,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
     },
     {
+      url: `${baseUrl}/press-releases/december-1`,
+      lastModified: new Date(),
+    },
+    {
       url: `${baseUrl}/sustainability`,
       lastModified: new Date(),
     },

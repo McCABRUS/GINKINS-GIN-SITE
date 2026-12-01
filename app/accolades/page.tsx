@@ -3,6 +3,7 @@ import RecentAwards from '../components/Accolades/Awards/RecentAwards';
 import BarBookFeature from '../components/Accolades/BarBookFeature';
 import Celebrated from '../components/Accolades/Celebrated';
 import PressHighlights from '../components/Accolades/Press/PressHighlights';
+import PressReleasesFeature from '../components/Accolades/Press/PressReleasesFeature';
 import ShopBannerCocktails from '../components/Cocktails/ShopBannerCocktails';
 import FooterMerch from '../components/FooterMerchCarousel/FooterMerch';
 import type { Metadata } from 'next';
@@ -20,6 +21,7 @@ export default function Accolades() {
         <Celebrated />
         <RecentAwards />
         <PressHighlights />
+        <PressReleasesFeature />
         <BarBookFeature />
         <ShopBannerCocktails />
         <FooterMerch />
